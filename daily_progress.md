@@ -79,7 +79,26 @@
 - Ran Restart Kernel and Run All Cells to confirm the notebook runs cleanly from top to bottom
 - Created daily progress log
 
+## December 2, 2026
+
+### Presentation
+
+- Built a 13-slide PowerPoint presentation (ishtiaq_capstone2_presentation.pptx) organized by the six questions, plus data preparation, additional analysis and the recommendation
+- Recreated the notebook's three charts as editable PowerPoint charts, and added a yearly revenue chart and a category growth chart
+- Added a timed 10-minute script to the speaker notes
+- Wrote a 10-minute video script that alternates between the slides and running the notebook live
+- Wrote a 5-minute script for the live presentation, run mostly from the notebook
+
+## December 3, 2026
+
+### Documentation
+
+- Rewrote the README with findings for each question, the additional analysis and the recommendation
+- Added a link to the daily progress log and a placeholder for the video link in the README
+- Moved Key Findings to the end of the daily progress log
+
 ### Key Findings
+
 
 - The data covers four full years: January 1, 2022 to December 31, 2025.
 - New Jersey earned \$5.18M and New York earned \$4.33M in in-store revenue, and New Jersey out-earned New York in 44 of 48 months.
@@ -88,6 +107,9 @@
 - Paterson had sales in only 14 of 48 months, which points to a closure or missing data.
 - 2024 revenue is almost identical to 2023, and several months match to the cent, so some 2023 data may have been copied into 2024.
 - October 2025 was the best month in both territories, with every category up 50% or more over September.
+- Technology & Accessories is 21% of transactions but 71% of revenue; Stationery is 21% of transactions but only 2% of revenue.
+- Textbooks grew only 16% (NJ) and 24% (NY) from 2022 to 2025 and are 24% below an average quarter in January to March.
+- Rewards members account for only about 10% of in-store revenue.
 - Technology & Accessories is 21% of transactions but 71% of revenue; Stationery is 21% of transactions but only 2% of revenue.
 - Textbooks grew only 16% (NJ) and 24% (NY) from 2022 to 2025 and are 24% below an average quarter in January to March.
 - Rewards members account for only about 10% of in-store revenue.
